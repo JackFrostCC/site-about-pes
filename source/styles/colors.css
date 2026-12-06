@@ -1,0 +1,11 @@
+:root {
+    --color-background: #f6b53b; 
+    --color-background-light: #ffca67;
+    --color-button: #d50f08; 
+    --color-article: #fff0db;
+    --color-text:  #1a1a1a;
+}
+
+.shadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}

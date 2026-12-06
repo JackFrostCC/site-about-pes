@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — Жил был пёс</title>
+    <meta name="description" content="Корзина «Жил был пёс»: проверьте заказ, выберите доставку или самовывоз, укажите адрес и время, примените промокод и получите бонусы за каждую покупку.">
+    <meta name="keywords" content="корзина, оформление заказа, доставка, самовывоз, промокод, бонусы">
+    <meta name="theme-color" content="#f6b53b">
+    <link rel="canonical" href="https://jackfrostcc.github.io/site-about-pes/cart.html">
+    <link rel="icon" type="image/png" href="source/images/favicon.png">
+    <meta property="og:title" content="Корзина — Жил был пёс">
+    <meta property="og:description" content="Корзина «Жил был пёс»: проверьте заказ, выберите доставку или самовывоз, укажите адрес и время, примените промокод и получите бонусы за каждую покупку.">
+    <meta property="og:image" content="https://jackfrostcc.github.io/site-about-pes/source/images/preview.jpg">
+    <meta property="og:url" content="https://jackfrostcc.github.io/site-about-pes/cart.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Жил был пёс">
+    <meta property="og:locale" content="ru_RU">
+    <link rel="stylesheet" href="source/styles/style.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="header">
+        <nav class="nav" aria-label="Основное меню">
+            <div class="nav--options shadow">
+                <div class="flex--row">
+                    <a class="button--transparent" href="index.html#about">
+                    О нас
+                </a>
+                    <a class="button--transparent" href="contacts.html">
+                    Контакты
+                </a>
+                </div>
+                <a class="button--transparent" href="#">
+                    Язык
+                </a>
+            </div>
+            <div class="nav--main">
+                <div class="flex--row">
+                    <a class="flex--row" href="index.html">
+                        <img class="image shadow" src="source/images/dog-logo.webp" alt="Жил был пёс — на главную" width="96" height="96">
+                    </a>
+                    <a class="button--transparent" href="menu.html">
+                    Меню
+                </a>
+                </div>
+                <a class="button--transparent button--active" aria-current="page" href="cart.html">
+                    Корзина
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Корзина</li></ol>
+        </nav>
+        <h1 class="page--title">Корзина</h1>
+        <div class="cart">
+            <section class="cart--list">
+                <article class="cart--item shadow" data-price="290">
+                    <img class="cart--item--image" src="source/images/shashlik.webp" alt="Классическая" width="236" height="314">
+                    <div class="cart--item--info">
+                        <span class="cart--item--title">Классическая</span>
+                        <span class="cart--item--text">Шаурма</span>
+                    </div>
+                    <div class="cart--item--count">
+                        <button class="cart--count--button" type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                        <span class="cart--count--value" aria-live="polite">2</span>
+                        <button class="cart--count--button" type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <span class="cart--item--price">580 ₽</span>
+                    <button class="cart--item--remove" type="button" aria-label="Удалить">×</button>
+                </article>
+                <article class="cart--item shadow" data-price="590">
+                    <img class="cart--item--image" src="source/images/shawarma.webp" alt="Пепперони" width="236" height="118">
+                    <div class="cart--item--info">
+                        <span class="cart--item--title">Пепперони</span>
+                        <span class="cart--item--text">Пицца, 30 см</span>
+                    </div>
+                    <div class="cart--item--count">
+                        <button class="cart--count--button" type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                        <span class="cart--count--value" aria-live="polite">1</span>
+                        <button class="cart--count--button" type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <span class="cart--item--price">590 ₽</span>
+                    <button class="cart--item--remove" type="button" aria-label="Удалить">×</button>
+                </article>
+                <article class="cart--item shadow" data-price="140">
+                    <img class="cart--item--image" src="source/images/salad.webp" alt="Морс клюквенный" width="235" height="236">
+                    <div class="cart--item--info">
+                        <span class="cart--item--title">Морс клюквенный</span>
+                        <span class="cart--item--text">Напиток, 0,5 л</span>
+                    </div>
+                    <div class="cart--item--count">
+                        <button class="cart--count--button" type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                        <span class="cart--count--value" aria-live="polite">2</span>
+                        <button class="cart--count--button" type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                    </div>
+                    <span class="cart--item--price">280 ₽</span>
+                    <button class="cart--item--remove" type="button" aria-label="Удалить">×</button>
+                </article>
+                <p class="cart--empty" id="cart-empty" hidden>Корзина пуста. Загляните в меню — там много вкусного.</p>
+                <a class="button--transparent cart--back" href="menu.html">← Вернуться в меню</a>
+            </section>
+            <aside class="cart--summary shadow" aria-labelledby="h-order">
+                <form id="order-form" class="cart--form" novalidate>
+                <h2 class="cart--summary--title" id="h-order">Ваш заказ</h2>
+                <div class="cart--switch">
+                    <button class="cart--switch--option cart--switch--active" type="button" data-mode="delivery" aria-pressed="true">Доставка</button>
+                    <button class="cart--switch--option" type="button" data-mode="pickup" aria-pressed="false">Самовывоз</button>
+                </div>
+                <div class="cart--field" id="address-field">
+                    <label class="sr-only" for="address">Адрес доставки</label>
+                    <input class="cart--input" type="text" id="address" name="address" placeholder="Адрес доставки" autocomplete="street-address" required>
+                </div>
+                <div class="cart--field">
+                    <label class="sr-only" for="time" id="time-label">Время доставки</label>
+                    <input class="cart--input" type="time" id="time" name="time" required>
+                </div>
+                <div class="cart--promo">
+                    <label class="sr-only" for="promo">Промокод</label>
+                    <input class="cart--input" type="text" id="promo" name="promo" placeholder="Промокод" autocomplete="off">
+                    <button class="button--transparent cart--promo--button" type="button" id="promo-apply">Применить</button>
+                </div>
+                <div class="cart--row">
+                    <span>Товары</span>
+                    <span id="cart-sum">1450 ₽</span>
+                </div>
+                <div class="cart--row">
+                    <span id="delivery-label">Доставка</span>
+                    <span id="cart-delivery">Бесплатно</span>
+                </div>
+                <div class="cart--row" id="discount-row" hidden>
+                    <span>Скидка</span>
+                    <span id="cart-discount"></span>
+                </div>
+                <div class="cart--row">
+                    <span>Бонусы</span>
+                    <span id="cart-bonus">+72</span>
+                </div>
+                <div class="cart--row cart--row--total">
+                    <span>Итого</span>
+                    <span id="cart-total">1450 ₽</span>
+                </div>
+                <button class="button--transparent cart--order" type="submit" id="order-btn">Оформить заказ</button>
+                <p class="cart--status" id="cart-status" role="status"></p>
+                </form>
+            </aside>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer--inner">
+            <span>© 2026 «Жил был пёс». Все права защищены.</span>
+            <nav class="footer--nav" aria-label="Нижнее меню">
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Меню</a>
+                <a href="cart.html">Корзина</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="source/js/cart.js" defer></script>
+</body>
+</html>

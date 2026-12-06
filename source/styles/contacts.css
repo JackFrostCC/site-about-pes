@@ -1,0 +1,62 @@
+.contacts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    font-family: sans-serif;
+    color: var(--color-text);
+}
+
+.contacts--card {
+    background-color: var(--color-background-light);
+    border-radius: 30px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacts--title {
+    font-size: 1.5rem;
+}
+
+.contacts--address {
+    font-style: normal;
+}
+
+.contacts--address dt {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.contacts--address a {
+    color: var(--color-text);
+}
+
+.contacts--form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacts--field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contacts--label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.contacts--textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+@media (max-width: 1024px) {
+    .contacts {
+        grid-template-columns: 1fr;
+    }
+}

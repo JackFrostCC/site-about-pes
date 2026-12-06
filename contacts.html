@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Жил был пёс</title>
+    <meta name="description" content="Контакты кафе «Жил был пёс»: адрес, режим работы, телефон и форма обратной связи. Напишите нам, если нужна помощь с заказом, или оставьте свой отзыв о нас.">
+    <meta name="keywords" content="контакты, адрес, режим работы, телефон, обратная связь, Жил был пёс">
+    <meta name="theme-color" content="#f6b53b">
+    <link rel="canonical" href="https://jackfrostcc.github.io/site-about-pes/contacts.html">
+    <link rel="icon" type="image/png" href="source/images/favicon.png">
+    <meta property="og:title" content="Контакты — Жил был пёс">
+    <meta property="og:description" content="Контакты кафе «Жил был пёс»: адрес, режим работы, телефон и форма обратной связи. Напишите нам, если нужна помощь с заказом, или оставьте свой отзыв о нас.">
+    <meta property="og:image" content="https://jackfrostcc.github.io/site-about-pes/source/images/preview.jpg">
+    <meta property="og:url" content="https://jackfrostcc.github.io/site-about-pes/contacts.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Жил был пёс">
+    <meta property="og:locale" content="ru_RU">
+    <link rel="stylesheet" href="source/styles/style.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="header">
+        <nav class="nav" aria-label="Основное меню">
+            <div class="nav--options shadow">
+                <div class="flex--row">
+                    <a class="button--transparent" href="index.html#about">
+                    О нас
+                </a>
+                    <a class="button--transparent button--active" aria-current="page" href="contacts.html">
+                    Контакты
+                </a>
+                </div>
+                <a class="button--transparent" href="#">
+                    Язык
+                </a>
+            </div>
+            <div class="nav--main">
+                <div class="flex--row">
+                    <a class="flex--row" href="index.html">
+                        <img class="image shadow" src="source/images/dog-logo.webp" alt="Жил был пёс — на главную" width="96" height="96">
+                    </a>
+                    <a class="button--transparent" href="menu.html">
+                    Меню
+                </a>
+                </div>
+                <a class="button--transparent" href="cart.html">
+                    Корзина
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol><li><a href="index.html">Главная</a></li><li aria-current="page">Контакты</li></ol>
+        </nav>
+        <h1 class="page--title">Контакты</h1>
+        <div class="contacts">
+            <section class="contacts--card shadow" aria-labelledby="h-where">
+                <h2 class="contacts--title" id="h-where">Как нас найти</h2>
+                <address class="contacts--address">
+                    <dl>
+                        <dt>Адрес</dt>
+                        <dd>г. Москва, ул. Лесная, д. 12</dd>
+                        <dt>Режим работы</dt>
+                        <dd>Ежедневно, с 10:00 до 23:00</dd>
+                        <dt>Телефон</dt>
+                        <dd><a href="tel:+74950000000">+7 (495) 000-00-00</a></dd>
+                        <dt>Почта</dt>
+                        <dd><a href="mailto:hello@zhil-byl-pes.example">hello@zhil-byl-pes.example</a></dd>
+                    </dl>
+                </address>
+            </section>
+            <section class="contacts--card shadow" aria-labelledby="h-feedback">
+                <h2 class="contacts--title" id="h-feedback">Обратная связь</h2>
+                <form id="feedback-form" class="contacts--form" novalidate>
+                    <div class="contacts--field">
+                        <label class="contacts--label" for="fb-name">Ваше имя</label>
+                        <input class="cart--input" type="text" id="fb-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="contacts--field">
+                        <label class="contacts--label" for="fb-phone">Телефон</label>
+                        <input class="cart--input" type="tel" id="fb-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="contacts--field">
+                        <label class="contacts--label" for="fb-message">Сообщение</label>
+                        <textarea class="cart--input contacts--textarea" id="fb-message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button class="button--transparent cart--order" type="submit">Отправить</button>
+                    <p class="cart--status" id="fb-status" role="status"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer--inner">
+            <span>© 2026 «Жил был пёс». Все права защищены.</span>
+            <nav class="footer--nav" aria-label="Нижнее меню">
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Меню</a>
+                <a href="cart.html">Корзина</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="source/js/contacts.js" defer></script>
+</body>
+</html>
