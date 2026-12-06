@@ -56,11 +56,12 @@
         </nav>
         <h1 class="page--title">Корзина</h1>
         <div class="cart">
-            <section class="cart--list">
+            <section class="cart--list" aria-labelledby="h-items">
+                <h2 class="sr-only" id="h-items">Товары в корзине</h2>
                 <article class="cart--item shadow" data-price="290">
                     <img class="cart--item--image" src="source/images/shashlik.webp" alt="Классическая" width="236" height="314">
                     <div class="cart--item--info">
-                        <span class="cart--item--title">Классическая</span>
+                        <h3 class="cart--item--title">Классическая</h3>
                         <span class="cart--item--text">Шаурма</span>
                     </div>
                     <div class="cart--item--count">
@@ -74,7 +75,7 @@
                 <article class="cart--item shadow" data-price="590">
                     <img class="cart--item--image" src="source/images/shawarma.webp" alt="Пепперони" width="236" height="118">
                     <div class="cart--item--info">
-                        <span class="cart--item--title">Пепперони</span>
+                        <h3 class="cart--item--title">Пепперони</h3>
                         <span class="cart--item--text">Пицца, 30 см</span>
                     </div>
                     <div class="cart--item--count">
@@ -88,7 +89,7 @@
                 <article class="cart--item shadow" data-price="140">
                     <img class="cart--item--image" src="source/images/salad.webp" alt="Морс клюквенный" width="235" height="236">
                     <div class="cart--item--info">
-                        <span class="cart--item--title">Морс клюквенный</span>
+                        <h3 class="cart--item--title">Морс клюквенный</h3>
                         <span class="cart--item--text">Напиток, 0,5 л</span>
                     </div>
                     <div class="cart--item--count">
@@ -111,7 +112,7 @@
                 </div>
                 <div class="cart--field" id="address-field">
                     <label class="sr-only" for="address">Адрес доставки</label>
-                    <input class="cart--input" type="text" id="address" name="address" placeholder="Адрес доставки" autocomplete="street-address" required>
+                    <input class="cart--input" type="text" id="address" name="address" placeholder="Адрес доставки" autocomplete="address-line1" required>
                 </div>
                 <div class="cart--field">
                     <label class="sr-only" for="time" id="time-label">Время доставки</label>
